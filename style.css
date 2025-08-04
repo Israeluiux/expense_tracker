@@ -1,0 +1,144 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.expense-container{
+    width: 30rem;
+    height: auto;
+    background-color: hsl(0, 0%, 95%);
+    border-radius: 2rem;
+    padding: 2rem;
+}
+
+.cards{
+    margin-bottom: 1rem;
+    display: flex;
+    gap: .5rem;
+}
+
+.total-card{
+    width: 17rem;
+    height: 5rem;
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: .5rem;
+    padding-left: .8rem;
+}
+
+.red{
+    background: #ff4136;
+    color: #fff;
+}
+
+.yellow{ 
+    background: #8000ff;
+    color: #fff;
+}
+
+/* background: #1e90ff; */
+
+#earning{
+    width: 98%;
+    height: 3rem;
+    border: none;
+    border-radius: .7rem;
+    padding-left: .4rem;
+    font-size: 1.2rem;
+}
+
+.error{
+    color: red;
+    /* font-weight: bold; */
+    font-size: 1.2rem;
+    margin-top: .7rem;
+}
+
+.single-box{
+    width: 12.8rem;
+    height: 3rem;
+    border: none;
+    border-radius: .7rem;
+    padding-left: .3rem;
+    font-size: 1rem;
+}
+
+.input-box{
+    margin-bottom: 1rem;
+}
+
+.remove{
+    padding: 1rem 1rem;
+    border: none;
+    border-radius: .7rem;
+    background: red;
+    color: white;
+}
+
+.remove:hover{
+    background: hsl(0, 100%, 65%);
+    cursor: pointer;
+}
+
+.btns{
+    margin-top: 1.2rem;
+}
+
+.btn{
+    padding: 1rem;
+    border-radius: .7rem;
+    border: none;
+    background: #131313;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: hsl(0, 0%, 17%);
+    cursor: pointer;
+}
+
+.results{
+    margin-top: 1.5rem;
+}
+
+.p{
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+}
+
+.bold, .amount-left{
+    font-weight: bold;
+}
+
+
+@media (max-width: 550px){
+    html{
+        font-size: 80%;
+    }
+
+    body{
+
+        background-color: hsl(0, 0%, 95%);
+    }
+
+    .expense-container{
+    width: 30rem;
+    height: auto;
+    background-color: hsl(0, 0%, 95%);
+    border-radius: 2rem;
+    padding: 2rem;
+}
+
+.main-container{
+    display: flex;
+}
+
+
+}

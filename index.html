@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Expense Tracker</title>
+</head>
+<body>
+       
+    <div class="main-container">
+        <div class="expense-container">
+            <h2>Expense Tracker</h2>
+            <div class="show-container">
+                <div class="cards">
+                <div class="total-card red">
+                    <p>Total expenses</p>
+                    <div class="p total"> <span class="bold" onchange="sumBudget()">0</span> </div>
+                </div>
+                
+                <div class="total-card yellow">
+                    <p>Amount remaining</p>
+                    <div class="p amount-left"><span class="bold" onchange="sumBudget()">0</span> </div>
+            </div>
+        </div>
+
+
+            <div class="show-earning">
+                <div class="earning">
+                <input id="earning" onchange="sumBudget()" type="number" placeholder="Input your total income">
+                <div class=" error"></div>
+            </div>
+            </div>
+            </div>
+
+            <h3>Your Budgets</h3>
+            <div class="input-container">
+                <div class="input-box">
+                    <input class="single-box expense" type="text" placeholder="Input your budget name">
+                    <input class="single-box budget" onchange="sumBudget()" type="number" placeholder="$0.00">
+                    <button onclick="deleteInput(this)" class="remove"><span class="fas fa-trash"></span></button>
+                </div>
+                <!-- dynamic inputs -->
+            </div>
+
+            <div class="btns">
+                <button class="btn new-budget" onclick="addBudget()">Add Budget</button>
+                <button class="btn sum-budget" onclick="sumBudget()">Sum Budget</button>
+                <button class="btn sum-budget" onclick="reset()">Reset</button>
+            </div>
+
+            <div class="results">
+            </div>
+
+
+
+
+
+
+        </div>
+    </div>
+
+<script src="app.js"></script>
+</body>
+</html>
